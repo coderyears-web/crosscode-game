@@ -1,0 +1,19 @@
+{
+  "name": "crosscode-game",
+  "version": "1.0.0",
+  "description": "CrossCode - An Action-RPG with puzzles and futuristic Sci-Fi scenario",
+  "main": "index.html",
+  "scripts": {
+    "start": "python -m http.server 8000 || node -e \"require('http').createServer((req,res)=>require('fs').createReadStream('.'+req.url).pipe(res)).listen(8000)\"",
+    "dev": "python -m http.server 8000"
+  },
+  "keywords": [
+    "game",
+    "rpg",
+    "html5",
+    "crosscode",
+    "adventure"
+  ],
+  "author": "Radical Fish Games",
+  "license": "Commercial"
+}
